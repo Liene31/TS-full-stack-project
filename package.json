@@ -1,0 +1,30 @@
+{
+  "name": "ts-full-stack-project",
+  "version": "1.0.0",
+  "description": "TS Full Stack Library Management System project",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "tsx watch --env-file=.env src/server.ts",
+    "build": "tsc",
+    "start": "node --env-file=.env dist/server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Liene31/TS-full-stack-project.git"
+  },
+  "author": "Liene",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Liene31/TS-full-stack-project/issues"
+  },
+  "homepage": "https://github.com/Liene31/TS-full-stack-project#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "@tsconfig/node22": "^22.0.5",
+    "@types/express": "^5.0.6",
+    "typescript": "^7.0.2"
+  }
+}
